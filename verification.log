@@ -1,0 +1,11 @@
+A/B TEST VERIFICATION LOG
+Eligible visitors: A=150, B=150
+Completed registrations: A=45, B=60
+Conversion rates: A=30.0%, B=40.0%
+Absolute improvement (B - A): +10.00 percentage points
+Relative improvement: +33.33%
+Two-proportion z statistic: 1.8157
+Two-sided p-value: 0.069419
+Alpha: 0.05
+Statistically significant: False
+Validation: PASS (unique independent visitors; minimum group size met)
